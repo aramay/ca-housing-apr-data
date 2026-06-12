@@ -1,0 +1,240 @@
+{
+  "tablea": {
+    "dataset_name": "Annual Progress Report Data (Table A)",
+    "fields": [
+      {
+        "field_name": "JURIS_NAME",
+        "field_label": "Jurisdiction",
+        "data_type": "Text",
+        "definition": "Name of jurisdiction submitting the report pursuant to Government Code 65400",
+        "valid_values_raw": "",
+        "valid_values": null
+      },
+      {
+        "field_name": "CNTY_NAME",
+        "field_label": "County",
+        "data_type": "Text",
+        "definition": "Name of the county where the jurisdiction is located",
+        "valid_values_raw": "",
+        "valid_values": null
+      },
+      {
+        "field_name": "YEAR",
+        "field_label": "Reporting Year",
+        "data_type": "Text",
+        "definition": "Reporting year of the APR",
+        "valid_values_raw": "",
+        "valid_values": null
+      },
+      {
+        "field_name": "PRIOR_APN",
+        "field_label": "Prior APN",
+        "data_type": "Text",
+        "definition": "The Assessor Parcel Number (APN) previously associated with the parcel, if applicable.",
+        "valid_values_raw": "Optional field",
+        "valid_values": null
+      },
+      {
+        "field_name": "APN",
+        "field_label": "Current APN",
+        "data_type": "Text",
+        "definition": "The current Assessor Parcel Number (APN) for the parcel on which the development is located.",
+        "valid_values_raw": "",
+        "valid_values": null
+      },
+      {
+        "field_name": "STREET_ADDRESS",
+        "field_label": "Street Address",
+        "data_type": "Text",
+        "definition": "The number and name of the street on which the development is located.",
+        "valid_values_raw": "",
+        "valid_values": null
+      },
+      {
+        "field_name": "PROJECT_NAME",
+        "field_label": "Project Name",
+        "data_type": "Text",
+        "definition": "The name of the project.",
+        "valid_values_raw": "Optional field",
+        "valid_values": null
+      },
+      {
+        "field_name": "JURS_TRACKING_ID",
+        "field_label": "Local Jurisdiction Tracking ID",
+        "data_type": "Text",
+        "definition": "A unique identifier assigned to the project by the jurisdiction (sometimes the permit number).",
+        "valid_values_raw": "",
+        "valid_values": null
+      },
+      {
+        "field_name": "UNIT_CAT",
+        "field_label": "Unit Category",
+        "data_type": "Text",
+        "definition": "Unit category of the development",
+        "valid_values_raw": "SFA: Single-Family Attached Unit\nSFD: Single-Family Detached Unit\n2 to 4: 2-, 3-, and 4-Plex Units per Structure\n5+: 5 or More Units Per Structure\nADU: Accessory Dwelling Unit\nMH: Mobile Home Unit",
+        "valid_values": [
+          "SFA: Single-Family Attached Unit",
+          "SFD: Single-Family Detached Unit",
+          "2 to 4: 2-, 3-, and 4-Plex Units per Structure",
+          "5+: 5 or More Units Per Structure",
+          "ADU: Accessory Dwelling Unit",
+          "MH: Mobile Home Unit"
+        ]
+      },
+      {
+        "field_name": "TENURE",
+        "field_label": "Tenure",
+        "data_type": "Text",
+        "definition": "Whether units are either proposed or planned at initial occupancy for renters or owners",
+        "valid_values_raw": "R (renter), or\nO (owner)",
+        "valid_values": [
+          "R (renter)",
+          "O (owner)"
+        ]
+      },
+      {
+        "field_name": "APP_SUBMIT_DT",
+        "field_label": "Date Application Submitted",
+        "data_type": "Date",
+        "definition": "Date the application was submitted to the jurisdiction. If the application was incomplete at the time of submittal, this will reflect the date the application was determined to be complete by the local government.",
+        "valid_values_raw": "",
+        "valid_values": null
+      },
+      {
+        "field_name": "VLOW_INCOME_DR",
+        "field_label": "Very Low-Income Deed Restricted",
+        "data_type": "Int",
+        "definition": "The number of units proposed in the development application that will be affordable to very-low income households (0-50% AMI) and will be deed restricted.",
+        "valid_values_raw": "",
+        "valid_values": null
+      },
+      {
+        "field_name": "VLOW_INCOME_NDR",
+        "field_label": "Very Low-Income Non Deed Restricted",
+        "data_type": "Int",
+        "definition": "The number of units proposed in the development application that will be affordable to very-low income households (0-50% AMI) and will not be deed restricted.",
+        "valid_values_raw": "",
+        "valid_values": null
+      },
+      {
+        "field_name": "LOW_INCOME_DR",
+        "field_label": "Low-Income Deed Restricted",
+        "data_type": "Int",
+        "definition": "The number of units proposed in the development application that will be affordable to low income households (50-80% AMI) and will be deed restricted.",
+        "valid_values_raw": "",
+        "valid_values": null
+      },
+      {
+        "field_name": "LOW_INCOME_NDR",
+        "field_label": "Low-Income Non Deed Restricted",
+        "data_type": "Int",
+        "definition": "The number of units proposed in the development application that will be affordable to low income households (50-80% AMI) and will not be deed restricted.",
+        "valid_values_raw": "",
+        "valid_values": null
+      },
+      {
+        "field_name": "MOD_INCOME_DR",
+        "field_label": "Moderate-Income Deed Restricted",
+        "data_type": "Int",
+        "definition": "The number of units proposed in the development application that will be affordable to moderate income households (80-120% AMI) and will be deed restricted.",
+        "valid_values_raw": "",
+        "valid_values": null
+      },
+      {
+        "field_name": "MOD_INCOME_NDR",
+        "field_label": "Moderate-Income Non Deed Restricted",
+        "data_type": "Int",
+        "definition": "The number of units proposed in the development application that will be affordable to moderate income households (80-120% AMI) and will not be deed restricted.",
+        "valid_values_raw": "",
+        "valid_values": null
+      },
+      {
+        "field_name": "ABOVE_MOD_INCOME",
+        "field_label": "Above Moderate-Income",
+        "data_type": "Int",
+        "definition": "The number of units proposed in the development application that will be affordable to above moderate income households (above 120% AMI).",
+        "valid_values_raw": "",
+        "valid_values": null
+      },
+      {
+        "field_name": "TOT_PROPOSED_UNITS",
+        "field_label": "Total Proposed Units",
+        "data_type": "Int",
+        "definition": "The total number of units submitted in the development application.",
+        "valid_values_raw": "",
+        "valid_values": null
+      },
+      {
+        "field_name": "TOT_APPROVED_UNITS",
+        "field_label": "Total Approved Units",
+        "data_type": "Int",
+        "definition": "The total number of units the local jurisdiction approved for this development application.",
+        "valid_values_raw": "",
+        "valid_values": null
+      },
+      {
+        "field_name": "TOT_DISAPPROVED_UNITS",
+        "field_label": "Total Disapproved Units",
+        "data_type": "Int",
+        "definition": "The total number of units the local jurisdiction did not approve (either if the project was denied or the number of units was reduced).",
+        "valid_values_raw": "",
+        "valid_values": null
+      },
+      {
+        "field_name": "APP_SUBMITTED_SB35",
+        "field_label": "Submitted Pursuant to SB 35",
+        "data_type": "Text",
+        "definition": "For APRs 2018-2022: Whether the application was submitted pursuant to Government Code section 65913.4, subdivision (b) (Streamlined Ministerial Approval Process (SB 35 Streamlining)).\n\nFor APRs 2023 and into the future: The streamlining provision the project was approved pursuant to (multiple selections possible)",
+        "valid_values_raw": "For APRs 2018-2022: No, Yes-But no action taken, Yes-Approved, Yes-Denied\n\nFor APRs 2023 and into the future: NONE, SB 9 (2021) – Duplex in SF Zone, SB 9 (2021) – Residential Lot Split, AB 2011 (2022), SB 6 (2022), SB 35 (2017)",
+        "valid_values": [
+          "For APRs 2018-2022: No, Yes-But no action taken, Yes-Approved, Yes-Denied",
+          "For APRs 2023 and into the future: NONE, SB 9 (2021) – Duplex in SF Zone, SB 9 (2021) – Residential Lot Split, AB 2011 (2022), SB 6 (2022), SB 35 (2017)"
+        ]
+      },
+      {
+        "field_name": "DENSITY_BONUS_RECEIVED",
+        "field_label": "Density Bonus Received",
+        "data_type": "Text",
+        "definition": "Whether or not a density bonus was requested for this development application.",
+        "valid_values_raw": "Yes, No",
+        "valid_values": [
+          "Yes",
+          "No"
+        ]
+      },
+      {
+        "field_name": "DENSITY_BONUS_APPROVED",
+        "field_label": "Density Bonus Approved",
+        "data_type": "Text",
+        "definition": "Whether or not the density bonus request for this development project was approved.",
+        "valid_values_raw": "Yes, No, N/A",
+        "valid_values": [
+          "Yes",
+          "No",
+          "N/A"
+        ]
+      },
+      {
+        "field_name": "APPLICATION_STATUS",
+        "field_label": "Application Status",
+        "data_type": "Text",
+        "definition": "The status of the application for this development.",
+        "valid_values_raw": "Approved, Pending, Disapproved, Withdrawn",
+        "valid_values": [
+          "Approved",
+          "Pending",
+          "Disapproved",
+          "Withdrawn"
+        ]
+      },
+      {
+        "field_name": "NOTES",
+        "field_label": "Notes",
+        "data_type": "Text",
+        "definition": "Any notes the jurisdiction added on this development.",
+        "valid_values_raw": "",
+        "valid_values": null
+      }
+    ]
+  }
+}
